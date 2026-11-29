@@ -1,0 +1,9 @@
+Location ID,Location HSCA start date,Dormant (Y/N),Care home?,Location Name,Care homes beds,Location Local Authority,Location City,Location Dual Registered,Primary ID (Dual registration locations),Service type - Care home service with nursing
+1-F001,2026-09-02,N,Y,Aire View Lodge,42,Leeds,Leeds,N,,Y
+1-F002,2026-08-15,N,Y,Roundhay House,30,Leeds,Leeds,N,,N
+1-F003,2026-10-01,N,Y,Kirkstall Court,56,Leeds,Leeds,Y,1-F003,Y
+1-F004,2026-10-01,N,Y,Kirkstall Court (dual),56,Leeds,Leeds,Y,1-F003,Y
+1-F005,2026-09-20,N,Y,Clifton Rise,24,Bristol,Bristol,N,,N
+1-F006,2025-01-10,N,Y,Old Oak Home,40,Bristol,Bristol,N,,N
+1-F007,2026-09-05,N,N,Bristol Dental Clinic,,Bristol,Bristol,N,,N
+1-F008,2026-09-25,Y,Y,Shelved Home,20,Bristol,Bristol,N,,N

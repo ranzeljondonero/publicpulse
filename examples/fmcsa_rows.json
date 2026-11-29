@@ -1,0 +1,67 @@
+{
+ "cut": "20260930",
+ "live": [
+  {
+   "dot_number": "9000001",
+   "legal_name": "Red Mesa Haulers LLC",
+   "phy_city": "DALLAS",
+   "phy_state": "TX",
+   "power_units": "9",
+   "add_date": "20190305",
+   "mcs150_date": "20261012"
+  },
+  {
+   "dot_number": "9000002",
+   "legal_name": "Overnight Express LLC",
+   "phy_city": "COLUMBUS",
+   "phy_state": "OH",
+   "power_units": "5",
+   "add_date": "20261003",
+   "mcs150_date": "20261003"
+  },
+  {
+   "dot_number": "9000003",
+   "legal_name": "Catch Up Freight",
+   "phy_city": "AKRON",
+   "phy_state": "OH",
+   "power_units": "60",
+   "add_date": "20150101",
+   "mcs150_date": "20261008"
+  },
+  {
+   "dot_number": "9000004",
+   "legal_name": "One More Truck Inc",
+   "phy_city": "TOLEDO",
+   "phy_state": "OH",
+   "power_units": "3",
+   "add_date": "20180101",
+   "mcs150_date": "20261009"
+  },
+  {
+   "dot_number": "9000005",
+   "legal_name": "National Fleet Co",
+   "phy_city": "HOUSTON",
+   "phy_state": "TX",
+   "power_units": "450",
+   "add_date": "20000101",
+   "mcs150_date": "20261010"
+  },
+  {
+   "dot_number": "9000006",
+   "legal_name": "Panhandle Hotshot",
+   "phy_city": "AMARILLO",
+   "phy_state": "TX",
+   "power_units": "7",
+   "add_date": "20200101",
+   "mcs150_date": "20261015"
+  }
+ ],
+ "prior": {
+  "9000001": 4,
+  "9000003": 2,
+  "9000004": 2,
+  "9000005": 400,
+  "9000006": 3
+ },
+ "_note": "fictional carriers; real FMCSA census field names"
+}

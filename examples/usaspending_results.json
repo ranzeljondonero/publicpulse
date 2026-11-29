@@ -1,0 +1,178 @@
+{
+ "TX": [
+  {
+   "Award ID": "FIXTURE-0001",
+   "Recipient Name": "Lone Ridge Roofing LLC",
+   "Award Amount": 1420000,
+   "Base Obligation Date": "2026-10-14",
+   "Awarding Agency": "Department of Defense",
+   "Awarding Sub Agency": "U.S. Army Corps of Engineers",
+   "generated_internal_id": "CONT_AWD_FIXTURE_0001",
+   "NAICS": {
+    "code": "238160",
+    "description": ""
+   },
+   "Description": "fictional fixture"
+  },
+  {
+   "Award ID": "FIXTURE-0002",
+   "Recipient Name": "Bluebonnet Facility Care Inc",
+   "Award Amount": 2310000,
+   "Base Obligation Date": "2026-10-09",
+   "Awarding Agency": "Department of Veterans Affairs",
+   "Awarding Sub Agency": "Department of Veterans Affairs",
+   "generated_internal_id": "CONT_AWD_FIXTURE_0002",
+   "NAICS": {
+    "code": "561720",
+    "description": ""
+   },
+   "Description": "fictional fixture"
+  },
+  {
+   "Award ID": "FIXTURE-0003",
+   "Recipient Name": "First Prairie Bank",
+   "Award Amount": 5000000,
+   "Base Obligation Date": "2026-10-08",
+   "Awarding Agency": "Department of the Treasury",
+   "Awarding Sub Agency": "",
+   "generated_internal_id": "CONT_AWD_FIXTURE_0003",
+   "NAICS": {
+    "code": "522110",
+    "description": ""
+   },
+   "Description": "fictional fixture"
+  },
+  {
+   "Award ID": "FIXTURE-0004",
+   "Recipient Name": "Mesa Steel Fabricators",
+   "Award Amount": 8800000,
+   "Base Obligation Date": "2026-09-30",
+   "Awarding Agency": "Department of Defense",
+   "Awarding Sub Agency": "Department of the Navy",
+   "generated_internal_id": "CONT_AWD_FIXTURE_0004",
+   "NAICS": {
+    "code": "332312",
+    "description": ""
+   },
+   "Description": "fictional fixture"
+  },
+  {
+   "Award ID": "FIXTURE-0005",
+   "Recipient Name": "Lone Ridge Roofing LLC",
+   "Award Amount": 1100000,
+   "Base Obligation Date": "2026-09-28",
+   "Awarding Agency": "Department of Defense",
+   "Awarding Sub Agency": "U.S. Army Corps of Engineers",
+   "generated_internal_id": "CONT_AWD_FIXTURE_0005",
+   "NAICS": {
+    "code": "238160",
+    "description": ""
+   },
+   "Description": "fictional fixture"
+  },
+  {
+   "Award ID": "FIXTURE-0006",
+   "Recipient Name": "Lockheed Martin Small Parts",
+   "Award Amount": 3000000,
+   "Base Obligation Date": "2026-10-01",
+   "Awarding Agency": "Department of Defense",
+   "Awarding Sub Agency": "Department of the Air Force",
+   "generated_internal_id": "CONT_AWD_FIXTURE_0006",
+   "NAICS": {
+    "code": "336413",
+    "description": ""
+   },
+   "Description": "fictional fixture"
+  }
+ ],
+ "OH": [
+  {
+   "Award ID": "FIXTURE-0007",
+   "Recipient Name": "Buckeye Excavation Co",
+   "Award Amount": 11200000,
+   "Base Obligation Date": "2026-10-16",
+   "Awarding Agency": "Department of Defense",
+   "Awarding Sub Agency": "U.S. Army Corps of Engineers",
+   "generated_internal_id": "CONT_AWD_FIXTURE_0007",
+   "NAICS": {
+    "code": "238910",
+    "description": ""
+   },
+   "Description": "fictional fixture"
+  },
+  {
+   "Award ID": "FIXTURE-0008",
+   "Recipient Name": "Cuyahoga Data Systems",
+   "Award Amount": 1050000,
+   "Base Obligation Date": "2026-10-02",
+   "Awarding Agency": "Department of Homeland Security",
+   "Awarding Sub Agency": "",
+   "generated_internal_id": "CONT_AWD_FIXTURE_0008",
+   "NAICS": {
+    "code": "541512",
+    "description": ""
+   },
+   "Description": "fictional fixture"
+  },
+  {
+   "Award ID": "FIXTURE-0009",
+   "Recipient Name": "Harbor/Keel JV",
+   "Award Amount": 4000000,
+   "Base Obligation Date": "2026-10-03",
+   "Awarding Agency": "Department of Defense",
+   "Awarding Sub Agency": "Department of the Navy",
+   "generated_internal_id": "CONT_AWD_FIXTURE_0009",
+   "NAICS": {
+    "code": "336611",
+    "description": ""
+   },
+   "Description": "fictional fixture"
+  }
+ ],
+ "NY": [
+  {
+   "Award ID": "FIXTURE-0010",
+   "Recipient Name": "Hudson Valley Electric Inc",
+   "Award Amount": 2640000,
+   "Base Obligation Date": "2026-10-11",
+   "Awarding Agency": "General Services Administration",
+   "Awarding Sub Agency": "General Services Administration",
+   "generated_internal_id": "CONT_AWD_FIXTURE_0010",
+   "NAICS": {
+    "code": "238210",
+    "description": ""
+   },
+   "Description": "fictional fixture"
+  },
+  {
+   "Award ID": "FIXTURE-0011",
+   "Recipient Name": "Tomorrow Paving Corp",
+   "Award Amount": 1900000,
+   "Base Obligation Date": "2026-11-30",
+   "Awarding Agency": "Department of Transportation",
+   "Awarding Sub Agency": "",
+   "generated_internal_id": "CONT_AWD_FIXTURE_0011",
+   "NAICS": {
+    "code": "237310",
+    "description": ""
+   },
+   "Description": "fictional fixture"
+  }
+ ],
+ "FL": [
+  {
+   "Award ID": "FIXTURE-0012",
+   "Recipient Name": "Gulfline Builders",
+   "Award Amount": 3700000,
+   "Base Obligation Date": "2026-07-01",
+   "Awarding Agency": "Department of Veterans Affairs",
+   "Awarding Sub Agency": "Department of Veterans Affairs",
+   "generated_internal_id": "CONT_AWD_FIXTURE_0012",
+   "NAICS": {
+    "code": "236220",
+    "description": ""
+   },
+   "Description": "fictional fixture"
+  }
+ ]
+}
